@@ -7,6 +7,15 @@ description: "Finnish-language publications and reports."
 # Publications in Finnish
 
 Nurminen, M., Kujanpää, T., Leppänen, Juho., & Hiltunen, R. (2026).
+<a class="titlelink" href="https://journal.fi/sla/article/view/184867">
+Rekisteritutkimus korkeakouluopiskelijoiden suun terveydenhuollon käynneistä eri terveydenhuollon sektoreilla</a>. _Sosiaalilääketieteellinen Aikakauslehti_
+
+Moustgaard, H., Nurminen, M., & Blomgren, J. (2026).
+<a class="titlelink" href="https://journal.fi/apollonia/article/view/195700">
+Kelan korvaama yksityinen hammashoito kohdentuu yhä hyvätuloisille</a>.
+_Apollonia – Proceedings of the Finnish Dental Society_, 2(4)
+
+Nurminen, M., Kujanpää, T., Leppänen, Juho., & Hiltunen, R. (2026).
 <a class="titlelink" href="https://hdl.handle.net/10138/630027">
 Korkeakouluopiskelijoiden avoterveydenhuollon käyttö monikanavaisessa palvelujärjestelmässä: rekisteritutkimus</a>. Raportteja 12. Kela. https://urn.fi/URN:ISBN:978-952-284-236-7
 
